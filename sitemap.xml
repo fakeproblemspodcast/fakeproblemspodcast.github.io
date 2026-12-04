@@ -2,11 +2,11 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://fakeproblemspodcast.com/</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-12-04</lastmod>
   </url>
   <url>
     <loc>https://fakeproblemspodcast.com/episodes/</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-12-04</lastmod>
   </url>
   <url>
     <loc>https://fakeproblemspodcast.com/episodes/ep1.html</loc>
@@ -171,5 +171,9 @@
   <url>
     <loc>https://fakeproblemspodcast.com/episodes/ep41.html</loc>
     <lastmod>2026-11-20</lastmod>
+  </url>
+  <url>
+    <loc>https://fakeproblemspodcast.com/episodes/ep42.html</loc>
+    <lastmod>2026-12-04</lastmod>
   </url>
 </urlset>
